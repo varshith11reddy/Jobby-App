@@ -1,0 +1,86 @@
+.link-item {
+  text-decoration: none;
+  list-style-type: none;
+}
+.jobCard-cont {
+  font-family: Roboto;
+  margin-bottom: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background-color: #202020;
+  border-radius: 10px;
+}
+.logo-role-cont {
+  display: flex;
+  align-items: center;
+}
+.company-logo {
+  width: 100px;
+  height: 100px;
+}
+.title-rating-cont {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-left: 20px;
+}
+.title {
+  font-family: Roboto;
+  color: white;
+  font-size: 24px;
+  margin-bottom: 0px;
+}
+.star-rating {
+  display: flex;
+  align-items: center;
+  margin: 0 10px;
+}
+.star {
+  margin: 0 10px;
+  color: #fbbf24;
+}
+.rating {
+  color: white;
+  font-family: Roboto;
+  font-weight: 500;
+}
+.details-cont {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.details-inner-cont {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.comb-cont {
+  margin-right: 10px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.comb-icon,
+.package-value {
+  color: #cbd5e1;
+  margin-right: 5px;
+}
+.comb-info {
+  margin-right: 15px;
+  color: #cbd5e1;
+}
+.hor-line {
+  border: 1px solid #475569;
+  width: 100%;
+}
+.job-description-text {
+  color: White;
+  font-size: 20px;
+  font-weight: 500;
+}
+.job-description {
+  color: #f1f5f9;
+}

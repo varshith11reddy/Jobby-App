@@ -1,0 +1,44 @@
+.home-cont {
+  height: 90vh;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/home-sm-bg.png');
+  background-size: cover;
+  width: 100%;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.home-heading {
+  font-size: 30px;
+  font-family: Roboto;
+  color: white;
+}
+.home-description {
+  color: #f8fafc;
+  font-size: 24px;
+  font-family: Roboto;
+}
+.home-button {
+  color: White;
+  background-color: #6366f1;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  outline: none;
+}
+@media screen and (min-width: 768px) {
+  .home-cont {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/home-lg-bg.png');
+    padding: 30px;
+    justify-content: center;
+  }
+  .home-heading {
+    font-size: 42px;
+  }
+  .home-description {
+    font-size: 30px;
+    max-width: 60%;
+  }
+}

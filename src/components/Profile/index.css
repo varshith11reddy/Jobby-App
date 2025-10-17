@@ -1,0 +1,39 @@
+.profile-cont {
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  border-radius: 15px;
+  background-size: cover;
+  padding: 15px;
+  height: 200px;
+}
+.profile-img {
+  height: 60px;
+  width: 60px;
+}
+.profile-name {
+  color: #6366f1;
+  font-size: 24px;
+  font-weight: 500;
+  font-family: Roboto;
+}
+.profile-bio {
+  color: #475569;
+}
+.profile-failure-cont,
+.loadcont {
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.retry-btn {
+  background-color: #4f46e5;
+  padding: 10px 15px;
+  margin-bottom: 20px;
+  color: white;
+  border-radius: 10px;
+  border: none;
+}
